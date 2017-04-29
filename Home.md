@@ -1,9 +1,9 @@
 #Galcor Files (.c)
-galcor
-gCONTROLLER
-gDSP
-gECON
-gERROR
-gGENERATOR
-gTERMINAL
-gTEST
+- galcor
+- gCONTROLLER
+- gDSP
+- gECON
+- gERROR
+- gGENERATOR
+- gTERMINAL
+- gTEST
