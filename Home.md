@@ -1,4 +1,4 @@
-#Galcor Files (.c)
+# Galcor Files (.c)
 - galcor
 - gCONTROLLER
 - gDSP
